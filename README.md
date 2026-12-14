@@ -46,4 +46,4 @@ An LLM diagnostic pipeline for industrial machinery. It reasons over several fau
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-alwathiq) · [alwathiqali@graduate.utm.my](mailto:alwathiqali@graduate.utm.my)
+[LinkedIn](https://www.linkedin.com/in/mohamed-alwathiq) · [wathiqghost@gmail.com](mailto:wathiqghost@gmail.com)
